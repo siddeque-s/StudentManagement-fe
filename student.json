@@ -1,0 +1,18 @@
+{
+  "studentDetails": [
+    {
+      "id": "8bcf",
+      "name": "Sidd",
+      "roll": "541",
+      "course": "Data Science",
+      "Marks": "95"
+    },
+    {
+      "id": "b7dd",
+      "name": "Siddeque",
+      "roll": "987",
+      "course": "MEARN",
+      "Marks": "99"
+    }
+  ]
+}
